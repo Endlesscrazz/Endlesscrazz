@@ -1,1 +1,7 @@
 instructions.md
+
+# session/local artifacts — never publish
+context-bridge-log.md
+context-bridge-state.db
+AI_docs/
+.DS_Store

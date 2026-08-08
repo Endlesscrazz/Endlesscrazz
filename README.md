@@ -1,16 +1,15 @@
 # Shreyas Patil
 
-MS in Computer Science at the University of Utah, graduating in May 2026.
+MS in Computer Science from the University of Utah (May 2026).
 
 I build backend systems, full-stack applications, and practical ML/AI products. My strongest areas are Java/Spring Boot, Python, FastAPI, Kafka, Docker, PostgreSQL, PyTorch, ONNX Runtime, and cloud-oriented system design. Lately, I have been focused on agentic AI systems, evaluation-driven ML projects, and tools that solve real workflow problems.
 
-I am currently looking for full-time roles for Summer/Fall 2026, with the best fit in backend engineering, full-stack product engineering, ML systems, MLE, applied AI, or agentic AI.
+I currently work as an AI Engineer at Energy4Life, building agentic AI systems and internal AI infrastructure — and I am always looking for exciting opportunities in the agentic AI space.
 
 ## Currently building
 
-- `Context-Bridge` - a local MCP server for session continuity in Claude Code that helps recover recent files, decisions, and next steps across chats.
-- `Clinical-Triage-Agent` - an agentic clinical NLP project using tool orchestration and an evaluation harness to measure extraction quality and hallucination rate.
-- `Airflow-rate-prediction` - an ML research pipeline for predicting building air-leak rates from thermal IR video.
+- `Job Radar` - a curation-first job-discovery pipeline: multi-source scraping, cost-routed LLM scoring with an eval harness, explainable match reasoning, and a web dashboard. Private while in active development.
+- `Multi-agent content engine` - an orchestrator/researcher/writer/validator system on the raw Anthropic SDK, with corpus-grounded generation and a validator that can refuse.
 
 ## Selected projects
 
@@ -31,7 +30,7 @@ Browser-based medical image retrieval with client-side inference using ONNX Runt
 ### [Clinical-Triage-Agent](https://github.com/Endlesscrazz/Clinical-Triage-Agent)
 Clinical AI agent that extracts diagnoses, medications, and follow-up actions from discharge summaries using tool orchestration.
 
-- Built around evaluation, not just demo outputs
+- Built around evaluation, not just demo outputs — measured `93%` diagnosis-field recall on an initial labeled eval set
 - Designed to measure field-level extraction quality, ICD hallucination rate, and tool reliability
 - Focused on defensible engineering decisions for real-world AI systems
 
@@ -57,6 +56,10 @@ Microservices backend built with Java, Spring Boot, PostgreSQL, and Docker.
 - Built to practice production backend patterns beyond classroom projects
 
 ## Experience snapshot
+
+### Energy4Life - AI Engineer
+- Building agentic AI systems and the internal AI/RAG infrastructure for the company
+- Working across multi-agent orchestration, evaluation, and production LLM cost/reliability tradeoffs
 
 ### University of Utah - Research Engineer (Software Systems)
 - Built async Python backend systems for compute-heavy workloads
