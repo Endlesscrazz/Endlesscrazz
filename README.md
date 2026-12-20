@@ -1,57 +1,85 @@
-# Shreyas Patil
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Shreyas Patil - AI Engineer at Energy4Life" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</div>
 
-AI Engineer at **Energy4Life** (Salt Lake City, UT) · M.S. in Computer Science, University of Utah (May 2026, GPA 3.8/4.0) · Ex-Software Engineer at **LTIMindtree**.
+<p align="center">
+  <a href="https://www.linkedin.com/in/shreyas-p-0710/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shreyas.patiledu07@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Endlesscrazz/pitloop"><img src="https://img.shields.io/badge/Flagship_OSS-Pitloop_v1.4.0-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Pitloop" /></a>
+  <a href="https://med-mir.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Med--MIR-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Med-MIR" /></a>
+  <a href="https://startup-compass-one.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Startup_Compass-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Startup Compass" /></a>
+</p>
 
-I build production AI systems and the distributed backend infrastructure that keeps them reliable in front of real users. My core work spans hybrid RAG and LLM evaluation, multi-agent control planes, MCP tooling, Python/FastAPI, Java/Spring Boot, Apache Kafka, PostgreSQL (`pgvector`), SQLite WAL, PyTorch, ONNX Runtime, and Azure.
+### What I Build & Care About
 
----
+- **Production AI:** Hybrid RAG, consent-bound agent memory, verbatim provenance, and eval-gated CI.
+- **Systems Rigor:** Fail-closed OAuth 2.1/OIDC, deterministic review gates, sub-second latency, and fast rollbacks.
+- **Now:** Shipping production AI systems on Azure at **Energy4Life** and maintaining **[Pitloop](https://github.com/Endlesscrazz/pitloop)** (52K LOC open-source agent control plane).
 
-## Featured Projects
+### Featured Work
 
-### [Pitloop](https://github.com/Endlesscrazz/pitloop) · Multi-Harness AI Agent Control Plane (`v1.4.0`, MIT)
-Zero-dependency local control plane (`52K LOC`, Python 3.11+ stdlib + SQLite WAL) coordinating Claude Code, Codex, Gemini, and TOML-configured local agents (`Aider`, `Ollama`, `Goose`, `OpenCode`).
-- **Orchestration & MCP:** Complexity-scored model routing, cheap read-only delegation, a 4-tool stdio MCP server, `<15ms` deterministic skill matching, and reversible SHA-256 profile bootstrapping across subprocess, `tmux`, and Docker containers.
-- **Deterministic Gates & Reliability:** Diff-only secret scan, path-scope and test-deletion guards, `git patch-id` diff receipts, opposite-vendor critic review blocking stale approvals, wave-only `--no-ff` DAG merge queue with automatic rollback, and 7 SQLite-persisted circuit breakers with cross-vendor failover.
-- **Verification:** 6-cell Linux/macOS CI (Python 3.11–3.13) with offline wheel checks; logged 57 pre-review stops across 320 verification runs and 83 labeled defects across 316 cross-vendor reviews.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Endlesscrazz/pitloop"><strong>Pitloop</strong></a> · <em>Multi-Harness AI Agent Control Plane</em><br/>
+      <img src="https://img.shields.io/badge/v1.4.0-MIT-0F766E?style=flat-square" alt="v1.4.0 MIT" />
+      <img src="https://img.shields.io/badge/52K_LOC-0_Runtime_Deps-3776AB?style=flat-square" alt="Zero Deps" />
+      <img src="https://img.shields.io/badge/MCP-SQLite_WAL-1F2937?style=flat-square" alt="MCP" /><br/>
+      Coordinates Claude Code, Codex, and Gemini with complexity routing, deterministic gates, and opposite-vendor review (83 defects caught in 316 reviews).
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Endlesscrazz/MED-MIR"><strong>Med-MIR</strong></a> · <em>Serverless Medical Image Retrieval</em> (<a href="https://med-mir.vercel.app/">Live</a>)<br/>
+      <img src="https://img.shields.io/badge/ONNX_INT8-2.6x_Faster-2563EB?style=flat-square" alt="ONNX INT8" />
+      <img src="https://img.shields.io/badge/Zero_Cloud_GPU-059669?style=flat-square" alt="Zero Cloud GPU" />
+      <img src="https://img.shields.io/badge/Recall@10-91.1%25-1F2937?style=flat-square" alt="Recall@10" /><br/>
+      Browser-side BiomedCLIP search over NIH ChestX-ray14 in Web Workers (<code>747MB -&gt; 260MB</code>, <code>49ms -&gt; 18ms</code>, <code>0.99</code> cosine fidelity).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Endlesscrazz/Startup-Compass"><strong>Startup Compass</strong></a> · <em>Civic Resource Navigator</em> (<a href="https://startup-compass-one.vercel.app/">Live</a>)<br/>
+      <img src="https://img.shields.io/badge/843ms_p50-4F46E5?style=flat-square" alt="843ms p50" />
+      <img src="https://img.shields.io/badge/100%25_Geo_Accuracy-059669?style=flat-square" alt="100% Geo" />
+      <img src="https://img.shields.io/badge/211_Programs-1F2937?style=flat-square" alt="211 Programs" /><br/>
+      Zero-DB semantic matching for Utah founders using 3072-dim embeddings and a two-pass hard county eligibility filter.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Endlesscrazz/Airflow-rate-prediction"><strong>Thermal IR Airflow ML</strong></a> · <em>UofU Research Pipeline</em><br/>
+      <img src="https://img.shields.io/badge/PyTorch-CNN--LSTM-EE4C2C?style=flat-square" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/R%C2%B2-0.86--0.89-059669?style=flat-square" alt="R2" />
+      <img src="https://img.shields.io/badge/100GB+_IR_Video-1F2937?style=flat-square" alt="100GB+ Video" /><br/>
+      Automated 5-stage CV pipeline (SAM ViT-B) and leakage-free <code>StratifiedGroupKFold</code> regression on SLURM HPC (<code>7K+</code> samples).
+    </td>
+  </tr>
+</table>
 
-### [Med-MIR](https://github.com/Endlesscrazz/MED-MIR) · Serverless Medical Image Retrieval ([Live Demo](https://med-mir.vercel.app/))
-Client-side multimodal medical image retrieval engine over 512-dim BiomedCLIP embeddings on NIH ChestX-ray14 (`91.1%` strict Recall@10, `100%` semantic) with a custom binary embedding stream loader.
-- Diagnosed ONNX dynamic-shape export failures to apply INT8 dynamic quantization, compressing model size `65%` (`747MB -> 260MB`) and speeding inference `2.6x` (`49ms -> 18ms`) at `0.99` cosine fidelity in browser Web Workers with zero cloud GPU hosting.
+<sub>Also on GitHub: <a href="https://github.com/Endlesscrazz/Clinical-Triage-Agent">Clinical-Triage-Agent</a> (eval-first clinical extraction) · <a href="https://github.com/Endlesscrazz/Context-Bridge">Context-Bridge</a> (local MCP session continuity)</sub>
 
-### [Startup Compass](https://github.com/Endlesscrazz/Startup-Compass) · Semantic Civic Resource Navigator ([Live Demo](https://startup-compass-one.vercel.app/))
-Live semantic matching engine for Utah founders over 211 civic and funding programs using Gemini 3072-dim embeddings, sub-millisecond `Float32Array` cosine ranking, and Groq explanations at `843ms p50` latency (zero databases, zero cold-start API calls).
-- Built the matching engine and two-pass rank-then-exclude pipeline enforcing hard county-level eligibility instead of soft score penalties (`100%` geographic accuracy across all 6 official stakeholder personas).
+### Experience
 
-### [Airflow-rate-prediction](https://github.com/Endlesscrazz/Airflow-rate-prediction) · Thermal IR ML Research Pipeline
-University of Utah research pipeline processing `100GB+` of thermal IR video into `7K+` training samples via a 5-stage CV pipeline (Theil-Sen temporal regression, Z-score heat maps, SAM ViT-B segmentation, OBB crop-rotate-resize) with zero manual labeling.
-- Designed a CNN-LSTM hybrid reaching test-set `R^2` of `0.86–0.89` across 3 materials after catching a `+0.30 R^2` session-level data leakage bug via `StratifiedGroupKFold` across `100+` Optuna trials on SLURM HPC with MLflow.
+| Role | Org | Key Shipped Work |
+|---|---|---|
+| **AI Engineer** | Energy4Life *(Jul 2026 - Present)* | Production hybrid RAG + consent-bound memory (`617ms` recall) + default-deny OAuth 2.1 on Azure (`~45s` rollback) |
+| **ML / Research Engineer** | Univ. of Utah *(Mar 2025 - Jan 2026)* | Thermal IR CNN-LSTM (`R² 0.86-0.89`), 5-stage CV pipeline, and async inference backend (`5s -> 30ms`) |
+| **Software Engineer** | LTIMindtree *(Jun 2022 - Jul 2024)* | Visa/Mastercard tokenization microservices (Java/Spring Boot) and Kafka latency reduction (`20s -> 1s`) |
 
-### [Clinical-Triage-Agent](https://github.com/Endlesscrazz/Clinical-Triage-Agent) · Evaluation-First Clinical Extraction Agent
-Tool-orchestrated clinical extraction agent for discharge summaries (diagnoses, medications, follow-up actions) built around field-level extraction quality, ICD hallucination tracking, and tool reliability.
+### Core Stack
 
-### [Context-Bridge](https://github.com/Endlesscrazz/Context-Bridge) · Local MCP Session Continuity Server
-Local MCP server for recovering active coding context across sessions from structured project logs rather than rescanning repositories.
-
----
-
-## Experience Snapshot
-
-- **AI Engineer, Energy4Life** (`Jul 2026 – Present`) — Production hybrid RAG service on Azure (`Postgres + pgvector`, cross-encoder reranking, calibrated abstention, eval-gated CI), consent-bound consumer long-term memory service behind a fail-closed API (`617ms` staging recall vs `800ms` gate), verbatim-provenance nightly LLM pipeline, and default-deny OAuth 2.1/OIDC access layer.
-- **Machine Learning Engineer (Research), University of Utah** (`Mar 2025 – Jan 2026`) — Thermal IR CNN-LSTM regression (`R^2 0.86–0.89`), 5-stage automated CV pipeline (`100GB+` video), and async Python inference backend cutting UI latency from `5s` to `30ms`.
-- **Software Engineer, LTIMindtree** (`Jun 2022 – Jul 2024`) — Java Spring Boot microservices for Visa/Mastercard FPAN-to-DPAN card tokenization with strict ACID guarantees across millions of daily transactions; contributed to Apache Kafka latency reduction (`20s -> 1s`); SonarQube CI/CD gates across `10+` microservices.
-
----
-
-## Core Stack
-
-- **LLM & Agents:** RAG, Hybrid Retrieval, Reranking, Long-Term Memory, Eval-Gated CI, Multi-Agent Systems, MCP
-- **ML & Inference:** PyTorch, Hugging Face, ONNX Runtime, INT8 Quantization, OpenCV, scikit-learn, MLflow, Optuna
-- **Backend & Data:** Python, Java, TypeScript, FastAPI, Spring Boot, Apache Kafka, PostgreSQL (`pgvector`), SQLite WAL, Next.js
-- **Cloud & Infra:** Azure (Container Apps, Key Vault), Docker, AWS (EC2, S3), OAuth 2.1/OIDC, GitHub Actions, SLURM HPC
-
----
-
-## Connect
-
-- **LinkedIn:** [linkedin.com/in/shreyas-p-0710](https://www.linkedin.com/in/shreyas-p-0710/)
-- **Email:** [shreyas.patiledu07@gmail.com](mailto:shreyas.patiledu07@gmail.com)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+  <img src="https://img.shields.io/badge/PostgreSQL_(pgvector)-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX" />
+  <img src="https://img.shields.io/badge/MCP-0F766E?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
